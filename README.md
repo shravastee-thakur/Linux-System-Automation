@@ -20,3 +20,16 @@ linux-health-monitor/
 │   └── rotate_reports.sh
 ├── run_monitor.sh
 └── README.md
+
+```
+Usage
+```text
+chmod +x run_monitor.sh scripts/*.sh
+./run_monitor.sh
+```
+
+Cron Scheduling
+To run every hour automatically:
+```text
+0 * * * * /path/to/linux-health-monitor/run_monitor.sh >> /path/to/linux-health-monitor/reports/cron.log 2>&1
+```
